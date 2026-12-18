@@ -14,6 +14,7 @@ continue it if needed.
 | Game | Source | Status |
 |---|---|---|
 | Resident Evil 2 (2019) | PS4 | ✅ |
+| Resident Evil 3 (2020) | PS5 | ✅ |
 
 ✅ = save loads in-game
 

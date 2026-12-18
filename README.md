@@ -1,0 +1,20 @@
+# ps-to-pc-saves
+
+*A set of scripts and information to convert PS4 & PS5 saves to PC.*
+
+Research notes and tools for converting **decrypted PS4/PS5 saves** into
+**PC (Steam) save format**, so a console playthrough can be continued on PC.
+
+Each game folder contains its conversion script(s) and a README with the full
+technical documentation, written so that an AI agent can pick up the work and
+continue it if needed.
+
+## Games
+
+| Game | Source | Status |
+|---|---|---|
+| Resident Evil 2 (2019) | PS4 | ✅ |
+
+✅ = save loads in-game
+
+New games will be added as their conversions are documented.

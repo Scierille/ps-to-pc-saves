@@ -16,6 +16,7 @@ continue it if needed.
 | Resident Evil 2 (2019) | PS4 | ✅ |
 | Resident Evil 3 (2020) | PS5 | ✅ |
 | Dead Island 2 (2023) | PS5 | ✅ (direct copy, no conversion) |
+| The Surge (2016) | PS4 | ✅ |
 
 ✅ = save loads in-game
 

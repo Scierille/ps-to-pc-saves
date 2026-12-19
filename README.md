@@ -19,6 +19,7 @@ continue it if needed.
 | The Surge (2016) | PS4 | ✅ |
 | Watch Dogs (2014) | PS4 | ✅ |
 | Resident Evil 4 (2023) | PS5 | ✅ |
+| Resident Evil Village (2021) | PS5 | ✅ |
 
 ✅ = save loads in-game
 

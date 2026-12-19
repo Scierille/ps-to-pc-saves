@@ -18,6 +18,7 @@ continue it if needed.
 | Dead Island 2 (2023) | PS5 | ✅ (direct copy, no conversion) |
 | The Surge (2016) | PS4 | ✅ |
 | Watch Dogs (2014) | PS4 | ✅ |
+| Resident Evil 4 (2023) | PS5 | ✅ |
 
 ✅ = save loads in-game
 

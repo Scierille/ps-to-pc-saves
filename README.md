@@ -20,6 +20,7 @@ continue it if needed.
 | Watch Dogs (2014) | PS4 | ✅ |
 | Resident Evil 4 (2023) | PS5 | ✅ |
 | Resident Evil Village (2021) | PS5 | ✅ |
+| Resident Evil 7 (2017) | PS4 | ✅ |
 
 ✅ = save loads in-game
 

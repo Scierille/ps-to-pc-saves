@@ -22,6 +22,7 @@ continue it if needed.
 | Resident Evil Village (2021) | PS5 | ✅ |
 | Resident Evil 7 (2017) | PS4 | ✅ |
 | Dead Space (2023) | PS5 | ✅ |
+| Zombie Army 4: Dead War (2015) | PS4 | ✅ |
 
 ✅ = save loads in-game
 

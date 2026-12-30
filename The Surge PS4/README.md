@@ -7,10 +7,12 @@ region; US region: CUSA04733).
 
 ## Result
 
-The conversion is a **2-byte header patch** (see below). The converted save is
-**recognized by the PC game**: it appears in the load menu and passes the
-engine's validation (no checksum error in the engine log). The script output
-was validated byte-for-byte against the file confirmed working.
+**Status: experimental.** The conversion is a **2-byte header patch** (see
+below). The converted save was **recognized by the PC game** and appeared in
+the load menu without a checksum error in the engine log. Full loading,
+progression preservation, and Cloud synchronization were not validated
+end-to-end. The script output matched the tested candidate byte-for-byte, but
+this proves reproducibility, not full in-game compatibility.
 
 Source: decrypted PS4 save CUSA04849, file `sdimg_autosave0/autosave0.sav`
 (level `core_arena`). PC save location:
@@ -59,7 +61,7 @@ registered in the Steam manifest (`remotecache.vdf`). Dropping files by hand
 into `remote/` is **not enough** (tested: manually injected extra `.sav`
 files stayed invisible to the game).
 
-Procedure that works:
+Injection procedure used for the test (menu recognition only):
 
 1. Close the game **and Steam completely**, disable Steam Cloud for the game.
 2. Replace the **content** of `autosave0.sav` (a file already known to the
@@ -68,7 +70,7 @@ Procedure that works:
    file), `localtime`/`time`/`remotetime`.
 4. Relaunch Steam + the game: the save appears in the menu.
 
-## Putting the save in the Steam Cloud (manual upload) — recipe that works
+## Putting the save in the Steam Cloud (manual upload) — recipe used for the test
 
 Context: with the cloud re-enabled, Steam overwrote the injected save by
 re-downloading the server version (the server is authoritative when the local
@@ -77,8 +79,9 @@ manifest is inconsistent). Approaches that failed: real sha + `syncstate 1`
 filename + community-guide entry (Steam deletes the entry — for a 100%
 RemoteStorage game, AutoCloud watches 0 files and never scans `remote/`).
 
-Recipe that works (state "modified locally, pending upload" — see Madeira
-issue #236, where `syncstate 3` is the state after a save write by the game):
+Recipe used for the test (state "modified locally, pending upload" — see Madeira
+issue #236, where `syncstate 3` is the state after a save write by the game).
+An observed upload does not validate full save compatibility:
 
 1. Close the game **and Steam completely** (the cloud can stay enabled).
 2. Place the converted save in `remote/autosave0.sav`.
@@ -103,7 +106,8 @@ got: …"), handy for fixing a header.
 
 - `TheSurge.exe` is packed (Themida-style stub): no static disassembly
   possible; the whole format was deduced by binary comparison PS4/PC.
-- No **The Surge 2** save exists in the collection.
+- **The Surge 2** is marked experimental in the root README; no validated
+  Surge 2 converter is included in this folder.
 
 ## Folder contents
 

@@ -16,7 +16,8 @@ continue it if needed.
 | Resident Evil 2 (2019) | PS4 | ✅ |
 | Resident Evil 3 (2020) | PS5 | ✅ |
 | Dead Island 2 (2023) | PS5 | ✅ (direct copy, no conversion) |
-| The Surge (2016) | PS4 | ✅ |
+| The Surge (2016) | PS4 | 🧪 Experimental |
+| The Surge 2 (2019) | PS4 | 🧪 Experimental |
 | Watch Dogs (2014) | PS4 | ✅ |
 | Resident Evil 4 (2023) | PS5 | ✅ |
 | Resident Evil Village (2021) | PS5 | ✅ |
@@ -26,5 +27,6 @@ continue it if needed.
 | Zombie Army 4: Dead War (2015) | PS4 | ✅ |
 
 ✅ = save loads in-game
+🧪 = experimental research; menu recognition or partial transfer only, not fully validated
 
 New games will be added as their conversions are documented.

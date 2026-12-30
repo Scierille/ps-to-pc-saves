@@ -21,6 +21,7 @@ continue it if needed.
 | Resident Evil 4 (2023) | PS5 | ✅ |
 | Resident Evil Village (2021) | PS5 | ✅ |
 | Resident Evil 7 (2017) | PS4 | ✅ |
+| Resident Evil 6 (2016) | PS4 | ✅ |
 | Dead Space (2023) | PS5 | ✅ |
 | Zombie Army 4: Dead War (2015) | PS4 | ✅ |
 
